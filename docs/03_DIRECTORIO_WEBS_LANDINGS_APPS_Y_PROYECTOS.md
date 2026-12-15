@@ -33,6 +33,17 @@
 | **Bolivia Chic** | `https://boliviachic.com/` (`/Users/kuchimac/Desktop/boliviachic.c0m`) | `React 19 + Vite 6 + Tailwind CSS 4 + TypeScript` (Cultura, moda y comunidad). |
 | **Proyectos Culturales Holding** | *El Centenial*, *Casa Red*, *Bongo Club* (`03_HOLDING_ELEUSIS_MASTER`) | Activos de marca, hospitalidad y eventos integrados al Holding. |
 
+### E. Inventario Completo Verificado en Hosting (`19` Dominios del Holding)
+Verificado en solo lectura mediante `CONN-04-HOSTINGER-RO` (`hostinger-kuchiuyas`, excluyendo `apple-technology.com` que permanece bloqueado en Mundo A):
+
+| Vertical | Dominios Verificados (`19`) |
+| :--- | :--- |
+| **1. Holding & Corporativo (`3`)** | `eleusis.apple-war.com`, `karapanza.in`, `api.karapanza.in` |
+| **2. Ecosistema Universo Life (`5`)** | `universolife.com`, `info.universolife.com`, `index.universolife.com`, `api.universolife.com`, `casa-red.universolife.com` |
+| **3. Medicina, IA Clínica & Personales (`5`)** | `drtapiavargas.com`, `formulario.drtapiavargas.com`, `token.drtapiavargas.com`, `itvmodels.com`, `fibonacci.itvmodels.com` |
+| **4. Medios, Sátira & Web3 (`3`)** | `kuchiuyas.com`, `porno.kuchiuyas.com`, `civitai.kuchiuyas.com` |
+| **5. Cultura, Comercio & Staging (`3`)** | `boliviachic.com`, `shop.boliviachic.com`, `coral-woodpecker-688846.hostingersite.com` *(staging)* |
+
 ---
 
 ## 2. Mundo A — Portales Forenses Privados (Cortafuegos Estricto)
