@@ -1,5 +1,26 @@
+# Credenciales y llaves (prohibido subir secretos)
 .env
-__pycache__/
-.DS_Store
+.env.*
+*.env
+*key.env
 credentials.json
+client_secret*.json
 token.json
+*token*
+*.pem
+*.key
+
+# Sistema / Python / Node / Binarios pesados
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Icon?
+node_modules/
+*.db
+*.sqlite
+*.pdf
+*.mp3
+*.m4a
+*.wav
+*.mp4

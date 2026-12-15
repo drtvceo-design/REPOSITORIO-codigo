@@ -1,0 +1,81 @@
+{
+  "fecha_actualizacion": "2026-12-15",
+  "arquitectura": "DOS_MUNDOS_CON_CORTAFUEGOS_ESTRICTO",
+  "repositorios": [
+    {
+      "nombre": "REPOSITORIO-codigo",
+      "url": "https://github.com/drtvceo-design/REPOSITORIO-codigo.git",
+      "ruta_local": "/Users/kuchimac/GitHub/REPOSITORIO-codigo",
+      "zona": "TRANSVERSAL_ARQUITECTURA",
+      "tag": "v2.0.0-arquitectura-ecosistema-unificado",
+      "contiene_secretos": false,
+      "contiene_datos_judiciales": false
+    },
+    {
+      "nombre": "CONSORCIO_LEGAL_ELEUSIS_PRINCIPAL",
+      "url": "https://github.com/drtvceo-design/CONSORCIO_LEGAL_ELEUSIS_PRINCIPAL.git",
+      "ruta_local": "/Users/kuchimac/CONSORCIO_DESPACHO/00_BOVEDA_GIT_CENTRAL_DESPACHO_UNICO",
+      "zona": "MUNDO_A_JUDICIAL",
+      "tag": "v2026.12.15-ecosistema-multicuenta-y-alboroto",
+      "workspace": "/Users/kuchimac/Mi unidad/00_DESPACHO_UNICO_TODOS_LOS_CASOS/00_DESPACHO_UNICO_MULTIAGENTE_A4_DIC2026.code-workspace"
+    },
+    {
+      "nombre": "BANCO-GANADERO-BOVEDA-CENTRAL",
+      "url": "https://github.com/drtvceo-design/BANCO-GANADERO-BOVEDA-CENTRAL.git",
+      "ruta_local": "/Users/kuchimac/CONSORCIO_DESPACHO/01_BANCO_GANADERO_BOVEDA_CENTRAL",
+      "zona": "MUNDO_A_JUDICIAL",
+      "tag": "v2026.12.15-integracion-total-4adiciones-cero-react-10147359",
+      "workspace": "/Users/kuchimac/Desktop/banco ganadero final /BANCO_GANADERO_MASTER_UNIFICADO_15DIC2026.code-workspace"
+    },
+    {
+      "nombre": "Apple-Technology",
+      "url": "https://github.com/drtvceo-design/Apple-Technology.git",
+      "ruta_local": "/Users/kuchimac/CONSORCIO_DESPACHO/02_APPLE_TECHNOLOGY_PLATFORM",
+      "zona": "MUNDO_A_JUDICIAL_INMUTABLE",
+      "tag": "v1.3.1-federacion-integracion-total-ganadero-15dic",
+      "nota": "Produccion https://apple-technology.com congelada en solo lectura GET/HEAD"
+    },
+    {
+      "nombre": "eleusis-icono-SA",
+      "url": "https://github.com/drtvceo-design/eleusis-icono-SA.git",
+      "ruta_local": "/Users/kuchimac/Desktop/Eleusis icono SA",
+      "remote_gforce": "/Volumes/G_FORCE_4TB/03_ARCHIVO_FRIO_LIBERACION_MEMORIA_MAC/REPOSITORIOS_GIT_HOLDING_ELEUSIS/eleusis-icono-SA.git",
+      "zona": "MUNDO_B_HOLDING_AISLADO",
+      "tag": "v1.0.0",
+      "workspace": "/Users/kuchimac/Desktop/Eleusis icono SA/ELEUSIS_ICONO_SA_HOLDING_MASTER.code-workspace"
+    }
+  ],
+  "gforce_4tb": {
+    "raiz": "/Volumes/G_FORCE_4TB",
+    "bovedas_mundo_a": [
+      "00_RESPALDO_ESPEJO_DESPACHO_UNICO_12_CASOS",
+      "02_RESPALDO_CONSORCIO_SIREJ_MASTER_Y_SQLITE",
+      "02_RESPALDOS_CRUDOS_SIREJ_GANADERO_DIC2026",
+      "08_RECOPILADOR_DOCUMENTAL_FORENSE_27_CASOS"
+    ],
+    "bovedas_puente_y_mundo_b": [
+      "01_BOVEDA_AUDIOS_AVA_Y_MULTIMEDIA_PESADA",
+      "03_ARCHIVO_FRIO_LIBERACION_MEMORIA_MAC",
+      "04_USO_PRACTICO_DIARIO_RAPIDO",
+      "05_BOVEDA_COMPLETA_FOTOS_Y_VIDEOS_DRIVE_E_ICLOUD",
+      "06_GEMINI_TASKS_CLASIFICADAS_Y_HERRAMIENTAS_REUTILIZABLES",
+      "07_MUSICA_Y_DOCUMENTOS_COMPLETOS_MAC_ICLOUD_DRIVE"
+    ]
+  },
+  "workspaces_locales_principales": [
+    "/Users/kuchimac/Mi unidad/00_DESPACHO_UNICO_TODOS_LOS_CASOS/00_DESPACHO_UNICO_MULTIAGENTE_A4_DIC2026.code-workspace",
+    "/Users/kuchimac/Desktop/banco ganadero final /BANCO_GANADERO_MASTER_UNIFICADO_15DIC2026.code-workspace",
+    "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/CUENTA_1_DRTVCEO_BANCA_EJECUTIVOS.code-workspace",
+    "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/CUENTA_2_DELATAPIAEMIR_LABORALES_CNS.code-workspace",
+    "/Users/kuchimac/.gemini/antigravity/scratch/00_PROYECTOS_POR_NUREJ/CUENTA_3_DRIGNACIODELATV_POKONAS_PALACIOS_CIVILES.code-workspace",
+    "/Users/kuchimac/Desktop/Eleusis icono SA/ELEUSIS_ICONO_SA_HOLDING_MASTER.code-workspace",
+    "/Users/kuchimac/Documents/pagina web/central-redes-drtapia.code-workspace",
+    "/Users/kuchimac/Desktop/kuchiuyas.com/KUCHIUYAS_KUCHITV_MASTER_MULTICUENTA_MULTIAGENTE.code-workspace"
+  ],
+  "plugins_totales_instalados": 42,
+  "modelos_compatibles": [
+    "Antigravity",
+    "Gemini CLI / Gemini Models",
+    "Claude / Claude Code"
+  ]
+}
