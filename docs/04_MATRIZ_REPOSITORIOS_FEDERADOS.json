@@ -7,7 +7,7 @@
       "url": "https://github.com/drtvceo-design/REPOSITORIO-codigo.git",
       "ruta_local": "/Users/kuchimac/GitHub/REPOSITORIO-codigo",
       "zona": "TRANSVERSAL_ARQUITECTURA",
-      "tag": "v2.0.2-auditoria-20-portales-v1.3.0",
+      "tag": "v2.0.3-google-flow-practico-v1.4.0",
       "contiene_secretos": false,
       "contiene_datos_judiciales": false
     },
@@ -41,7 +41,7 @@
       "ruta_local": "/Users/kuchimac/Desktop/Eleusis icono SA",
       "remote_gforce": "/Volumes/G_FORCE_4TB/03_ARCHIVO_FRIO_LIBERACION_MEMORIA_MAC/REPOSITORIOS_GIT_HOLDING_ELEUSIS/eleusis-icono-SA.git",
       "zona": "MUNDO_B_HOLDING_AISLADO",
-      "tag": "v1.3.0",
+      "tag": "v1.4.0",
       "workspace": "/Users/kuchimac/Desktop/Eleusis icono SA/ELEUSIS_ICONO_SA_HOLDING_MASTER.code-workspace"
     }
   ],
