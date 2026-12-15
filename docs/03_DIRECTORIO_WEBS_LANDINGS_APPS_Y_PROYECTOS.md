@@ -33,16 +33,16 @@
 | **Bolivia Chic** | `https://boliviachic.com/` (`/Users/kuchimac/Desktop/boliviachic.c0m`) | `React 19 + Vite 6 + Tailwind CSS 4 + TypeScript` (Cultura, moda y comunidad). |
 | **Proyectos Culturales Holding** | *El Centenial*, *Casa Red*, *Bongo Club* (`03_HOLDING_ELEUSIS_MASTER`) | Activos de marca, hospitalidad y eventos integrados al Holding. |
 
-### E. Inventario Completo Verificado en Hosting (`19` Dominios del Holding)
-Verificado en solo lectura mediante `CONN-04-HOSTINGER-RO` (`hostinger-kuchiuyas`, excluyendo `apple-technology.com` que permanece bloqueado en Mundo A):
+### E. Inventario Completo Verificado en Hosting (`19` Dominios Hostinger + `2` Externos = `20/20 HTTP 200 OK`)
+Verificado en solo lectura mediante `CONN-04-HOSTINGER-RO` (`hostinger-kuchiuyas`, excluyendo `apple-technology.com` que permanece bloqueado en Mundo A) y `CONN-05-HTTP-PORTALES-RO` (`20/20` portales productivos respondiendo `HTTP 200 OK` en vivo + `1` staging):
 
-| Vertical | Dominios Verificados (`19`) |
+| Vertical | Dominios Verificados (`19` Hostinger + `2` Externos) |
 | :--- | :--- |
-| **1. Holding & Corporativo (`3`)** | `eleusis.apple-war.com`, `karapanza.in`, `api.karapanza.in` |
-| **2. Ecosistema Universo Life (`5`)** | `universolife.com`, `info.universolife.com`, `index.universolife.com`, `api.universolife.com`, `casa-red.universolife.com` |
-| **3. Medicina, IA Clínica & Personales (`5`)** | `drtapiavargas.com`, `formulario.drtapiavargas.com`, `token.drtapiavargas.com`, `itvmodels.com`, `fibonacci.itvmodels.com` |
-| **4. Medios, Sátira & Web3 (`3`)** | `kuchiuyas.com`, `porno.kuchiuyas.com`, `civitai.kuchiuyas.com` |
-| **5. Cultura, Comercio & Staging (`3`)** | `boliviachic.com`, `shop.boliviachic.com`, `coral-woodpecker-688846.hostingersite.com` *(staging)* |
+| **1. Holding & Corporativo (`4`)** | `eleusis-icono.com` *(externo, 200)*, `eleusis.apple-war.com` *(200)*, `karapanza.in` *(200)*, `api.karapanza.in` *(200)* |
+| **2. Ecosistema Universo Life (`5`)** | `universolife.com` *(200)*, `info.universolife.com` *(200)*, `index.universolife.com` *(200)*, `api.universolife.com` *(200)*, `casa-red.universolife.com` *(200)* |
+| **3. Medicina, IA Clínica & Personales (`5`)** | `drtapiavargas.com` *(200)*, `formulario.drtapiavargas.com` *(200)*, `token.drtapiavargas.com` *(200)*, `itvmodels.com` *(200)*, `fibonacci.itvmodels.com` *(200)* |
+| **4. Medios, Sátira & Web3 (`4`)** | `kuchiuyas.com` *(200)*, `porno.kuchiuyas.com` *(200)*, `civitai.kuchiuyas.com` *(200)*, `panacea-icono.org` *(externo, 200)* |
+| **5. Cultura, Comercio & Staging (`3`)** | `boliviachic.com` *(200)*, `shop.boliviachic.com` *(200)*, `coral-woodpecker-688846.hostingersite.com` *(staging)* |
 
 ---
 
